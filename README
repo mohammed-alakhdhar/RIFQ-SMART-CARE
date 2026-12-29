@@ -1,0 +1,54 @@
+RIFQ | رِفق
+
+Silent support that understands your child before words are spoken.
+
+RIFQ is an intelligent sensory support platform designed to help families and educators better understand early signs of sensory distress in children with autism, particularly non-verbal children.
+
+The Challenge
+
+Children with autism may experience sensory distress without being able to communicate their discomfort verbally. Traditional support often begins after signs of distress become visible.
+
+Our Solution
+
+RIFQ combines a soft, sensory-friendly wearable bracelet with an intelligent digital platform to monitor physiological and environmental indicators.
+
+Key Features
+
+* Heart rate monitoring.
+* Movement and activity tracking.
+* Ambient noise monitoring without recording conversations.
+* Personalized baseline tracking.
+* Early awareness notifications.
+* Sensory trigger analytics.
+* Family and school monitoring dashboard.
+
+How It Works
+
+1. The wearable collects physiological and environmental indicators.
+2. The system compares readings with the child’s personal baseline.
+3. Unusual patterns generate an early awareness notification.
+4. Caregivers can review the context and respond.
+5. Historical observations help improve personalized insights.
+
+Technology
+
+* Base44: Platform development.
+* AI: Behavioral pattern analysis concept.
+* IoT: Wearable sensor integration concept.
+* Database: Child profiles, activities, and monitoring records.
+
+Prototype
+
+The current hackathon prototype uses simulated wearable sensor data to demonstrate the platform workflow.
+
+Project Status
+
+Hackathon MVP – Prototype Development.
+
+Important: RIFQ is a supportive awareness tool, not a medical diagnostic system. Its indicators and predictions require clinical validation.
+
+Vision
+
+Every child deserves to be understood, even before words are spoken.
+
+RIFQ | رِفق
